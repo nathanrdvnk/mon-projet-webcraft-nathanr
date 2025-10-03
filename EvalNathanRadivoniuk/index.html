@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WebCraft Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo"><a href="#accueil"><img src="images/logo.jpg" alt="WebCraft Solutions"></a></div>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="./apropos.html">À propos</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1 aria-label="Bienvenue chez WebCraft Solutions">Bienvenue chez WebCraft Solutions</h1>
+        <h2>Votre partenaire de confiance pour des solutions web innovantes.</h2>
+    </section>
+    <div class="portfolio">
+        <div class="filters" id="filters">
+            <button id="clear-filters">Tout</button>
+            <div id="tech-buttons"></div>
+        </div>
+        <div class="container1" id="accueil">
+            <div class="grid1" id="grid1">
+                <div class="case1"></div>
+            </div>
+        </div>
+    </div>
+    <div id="projectModal" class="modal"
+        style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.6); justify-content:center; align-items:center; z-index:9999;">
+        <div
+            style="background:white; padding:20px; border-radius:8px; max-width:500px; width:90%; position:relative; color: black;">
+            <button id="closeModalBtn"
+                style="position:absolute; top:10px; right:10px; font-size:24px; background:transparent; border:none; cursor:pointer;"></button>
+            <h2 id="modalTitle"></h2>
+            <p><strong>Client :</strong> <span id="modalClient"></span></p>
+            <p><strong>Technologies :</strong> <span id="modalTechs"></span></p>
+            <p><strong>Catégories :</strong> <span id="categories"></span></p>
+            <p id="modalDescription"></p>
+            <img id="modalImage" style="max-width:100%; border-radius:8px; margin-top:10px; display:none;">
+        </div>
+    </div>
+
+    </div>
+    <footer>
+        <canvas id="canvas1"></canvas>
+        <p class="footer">&copy ; 2025 WebCraft Solutions. Tous droits réservés.</p>
+    </footer>
+    <script src="footer.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
